@@ -4,6 +4,39 @@ const axios = require("axios");
 const dfs = require('../../src');
 const exchangeUtils = dfs.utils.zeroExExchange;
 
+describe('0x exchange wrapper', () => {
+  it('uses the current Mainnet wrapper for quotes and sell actions', async () => {
+    const wrapper = '0x2463d84a4ACF9e01Bb28083CB3053f09bffAcc01';
+    const account = '0x0a80C3C540eEF99811f4579fa7b1A0617294e06f';
+    const originalGet = axios.get;
+    let requestedUrl;
+
+    axios.get = async (url) => {
+      requestedUrl = url;
+      return {
+        status: 200,
+        data: {
+          price: '1',
+          guaranteedPrice: '1',
+          protocolFee: '0',
+          value: '0',
+          to: account,
+          allowanceTarget: account,
+          data: '0x',
+        },
+      };
+    };
+
+    try {
+      const action = await exchangeUtils.createSellAction('1', 'ETH', 'DAI', '0', 0, account, account);
+      assert.equal(new URL(requestedUrl).searchParams.get('takerAddress'), wrapper);
+      assert.equal(action.args[0][9][0], wrapper);
+    } finally {
+      axios.get = originalGet;
+    }
+  });
+});
+
 describe.skip('Exchange utils', () => {
 
   const prices = {};

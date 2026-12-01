@@ -11,7 +11,7 @@ import { SellAction } from '../actions/basic';
 import { parsePriceFromContract, formatPriceForContract } from './general';
 
 const API_URL = 'https://api.0x.org/swap/v1/';
-const ZEROX_WRAPPER = '0x0c4e16899f2059F4e41ddB164317414a5c0d2988';
+const ZEROX_WRAPPER = '0x2463d84a4ACF9e01Bb28083CB3053f09bffAcc01';
 
 /**
  * Gets price estimate from 0x API.
