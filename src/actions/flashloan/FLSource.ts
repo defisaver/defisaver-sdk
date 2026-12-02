@@ -33,6 +33,7 @@ export const supportedFlashLoanSources: Readonly<Record<number, readonly FLSourc
   ],
   [NETWORKS.linea.chainId]: [FLSource.AAVEV3],
   [NETWORKS.plasma.chainId]: [FLSource.AAVEV3, FLSource.BALANCER_V3],
+  [NETWORKS.avalanche.chainId]: [FLSource.BALANCER, FLSource.AAVEV3, FLSource.BALANCER_V3],
 };
 
 export const isFlashLoanSourceSupported = (source: FLSource, chainId: number = CONFIG.chainId): boolean => supportedFlashLoanSources[chainId]?.includes(source) ?? false;

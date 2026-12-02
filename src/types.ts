@@ -32,6 +32,7 @@ type Networks = {
   base:Network,
   linea:Network,
   plasma:Network,
+  avalanche:Network,
 };
 
 type TxSaverData = {

@@ -27,6 +27,7 @@ const supported = new Map([
   [networks.base, [FLSource.BALANCER, FLSource.AAVEV3, FLSource.UNIV3, FLSource.MORPHO_BLUE, FLSource.BALANCER_V3]],
   [networks.linea, [FLSource.AAVEV3]],
   [networks.plasma, [FLSource.AAVEV3, FLSource.BALANCER_V3]],
+  [networks.avalanche, [FLSource.BALANCER, FLSource.AAVEV3, FLSource.BALANCER_V3]],
 ]);
 
 describe('Unified flashloans', () => {
