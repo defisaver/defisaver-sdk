@@ -62,6 +62,14 @@ export const NETWORKS : Networks = {
     rpcUrls: ['https://rpc.plasma.to'],
     nativeCurrency: { name: 'XPL', decimals: 18, symbol: 'XPL' },
   },
+  avalanche: {
+    chainId: 43114,
+    chainName: 'Avalanche C-Chain',
+    blockExplorerUrls: ['https://snowscan.xyz/'],
+    iconUrls: ['https://icons.llamao.fi/icons/chains/rsz_avalanche.jpg'],
+    rpcUrls: ['https://api.avax.network/ext/bc/C/rpc'],
+    nativeCurrency: { name: 'Avalanche', decimals: 18, symbol: 'AVAX' },
+  },
 };
 
 /**
