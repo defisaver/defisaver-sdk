@@ -242,7 +242,6 @@ export const actionAddresses = {
     MStableClaim: '0xD56F0EC66267958e08c91547c259cCAC006BF118',
 
     // Automation and fees
-    McdRatioCheck: '0x3f09773e5e945C6Aa1bc8a8B3492f507620DE1e1',
     GasFeeTaker: '0x431F1E1A9859EF99953801dbdeB31d2846ADcc0d',
 
     // Curve stETH pool
@@ -258,10 +257,7 @@ export const actionAddresses = {
     McdRepayComposite: '0x0000000000000000000000000000000000000000',
 
     // Automation
-    TrailingStopTrigger: '0x0000000000000000000000000000000000000000',
-    CBRebondTrigger: '0x6Bb48580977e2aBfD6c70B522204EFbe828a9428',
     CBUpdateRebondSub: '0x2709Fd59a27F35997dFf618E3C68ABA1c9e91465',
-    LiquityRatioCheck: '0x4AE38243936FAcb0f42993D676b7df1Bb31082d9',
 
     // Convex
     ConvexDeposit: '0x3Ecc4F1FD5aA09D2E13Ec9ebFdF102063d66F458',
@@ -298,9 +294,6 @@ export const actionAddresses = {
     CurveUsdSelfLiquidateWithColl:
              '0x7cE305FC2A18c6820a533AD418dC0A549aFeDcAF',
     CurveUsdGetDebt: '0x3Bb41d3f300dA758780fe7696bb4fB93cD7172fB',
-    CurveUsdCollRatioTrigger:
-             '0xFCc610809b735BB13E583c5E46595457083D2b0c',
-    CurveUsdCollRatioCheck: '0x8c65f37ca216de1625886431249be13ead051388',
     CurveUsdSelfLiquidateWithCollTransient:
              '0x9c41eA5D82AF27Fd436Cd4Cf525808313B35f0D1',
     CurveUsdLevCreateTransient:
@@ -460,9 +453,7 @@ export const actionAddresses = {
     FLAaveV3CarryDebt: '0x4ab7a392aF23215A9049A64F3B2d44726aD2D6fe',
 
     // Automation and fees
-    AaveV3RatioTrigger: '0xB76e3f7694589D0f34ba43b17AD0D15350Ab5f85',
     GasFeeTakerL2: '0xB3dB299622A9DB0E944ccda2Ef899d6fF365B082',
-    AaveV3RatioCheck: '0x7A36779a7b5F1128B28932604057d5b63361297c',
 
     // Uniswap V3
     UniCollectV3: '0xad1D55a73D6d8b2218a4aD599c88d9550fb54cd7',
@@ -540,7 +531,6 @@ export const actionAddresses = {
 
     // Automation and fees
     GasFeeTakerL2: '0x2F64f73B222B4978CAfd0295c0fa106cE5f34996',
-    AaveV3RatioCheck: '0x4a5c2cbCFB921b596Dec049389899CC8Eb4678ED',
 
     // Uniswap V3
     UniCollectV3: '0xd521cbEfE58440d1C31FD0baF41fdfE18D028704',

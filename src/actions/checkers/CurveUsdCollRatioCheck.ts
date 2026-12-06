@@ -14,7 +14,7 @@ export class CurveUsdCollRatioCheck extends Action {
    * @param controllerAddr
    */
   constructor(ratioState:uint8, targetRatio:uint256, controllerAddr: EthAddress) {
-    super('CurveUsdCollRatioCheck', getAddr('CurveUsdCollRatioCheck'), ['uint8', 'uint256', 'address'], [ratioState, targetRatio, controllerAddr]);
+    super('CurveUsdCollRatioCheck', getAddr('Empty'), ['uint8', 'uint256', 'address'], [ratioState, targetRatio, controllerAddr]);
 
     this.mappableArgs = [
       this.args[0],
