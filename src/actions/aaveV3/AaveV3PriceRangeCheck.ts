@@ -5,7 +5,7 @@ import { EthAddress, uint256 } from '../../types';
 /**
  * AaveV3PriceRangeCheck - Checks that the current Aave V3 oracle price is inside the allowed range and reverts if not.
  *
- * @dev Returns the current price of the base token in quote token, scaled by 1e8.
+ * @dev Returns the current price of the base token in quote token, scaled by 1e18.
  *
  * @category AaveV3
  */
@@ -13,8 +13,8 @@ export class AaveV3PriceRangeCheck extends Action {
   /**
    * @param baseToken Token which is quoted
    * @param quoteToken Token in which the price is expressed
-   * @param minPrice Min allowed price of base token in quote token, scaled by 1e8
-   * @param maxPrice Max allowed price of base token in quote token, scaled by 1e8
+   * @param minPrice Min allowed price of base token in quote token, scaled by 1e18
+   * @param maxPrice Max allowed price of base token in quote token, scaled by 1e18
    */
   constructor(
     baseToken: EthAddress,

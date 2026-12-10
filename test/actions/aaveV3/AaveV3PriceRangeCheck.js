@@ -6,8 +6,8 @@ const { encodeForDsProxyCall, encodeForRecipe } = require('../../_actionUtils');
 describe('Action: AaveV3PriceRangeCheck', () => {
   const baseToken = '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48';
   const quoteToken = '0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2';
-  const minPrice = '30000000';
-  const maxPrice = '60000000';
+  const minPrice = '300000000000000000';
+  const maxPrice = '600000000000000000';
 
   it('constructor', () => {
     const action = new dfs.actions.aaveV3.AaveV3PriceRangeCheck(
