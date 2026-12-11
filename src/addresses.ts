@@ -242,8 +242,7 @@ export const actionAddresses = {
     MStableClaim: '0xD56F0EC66267958e08c91547c259cCAC006BF118',
 
     // Automation and fees
-    McdRatioCheck: '0x3f09773e5e945C6Aa1bc8a8B3492f507620DE1e1',
-    GasFeeTaker: '0x431F1E1A9859EF99953801dbdeB31d2846ADcc0d',
+    GasFeeTaker: '0x9Af76465F95A6a8232859333149Fcea48fadFBBB',
 
     // Curve stETH pool
     CurveStethPoolDeposit: '0x5Ae5870dC0C780e9eb68bE7a223eCd7F3BDad12B',
@@ -251,17 +250,14 @@ export const actionAddresses = {
 
     // Curve
     CurveDeposit: '0xf46aCCE6d2559971bF5Aea03A10B3679709CE43d',
-    CurveWithdraw: '0x7127A1Cd69eC2A1F91661bc0ED40aD5B73898A54',
+    CurveWithdraw: '0x63d29e8c9ea520fdcc794a3048a8dede2b884f12',
 
     // Maker composites
     McdBoostComposite: '0x0000000000000000000000000000000000000000',
     McdRepayComposite: '0x0000000000000000000000000000000000000000',
 
     // Automation
-    TrailingStopTrigger: '0x0000000000000000000000000000000000000000',
-    CBRebondTrigger: '0x6Bb48580977e2aBfD6c70B522204EFbe828a9428',
     CBUpdateRebondSub: '0x2709Fd59a27F35997dFf618E3C68ABA1c9e91465',
-    LiquityRatioCheck: '0x4AE38243936FAcb0f42993D676b7df1Bb31082d9',
 
     // Convex
     ConvexDeposit: '0x3Ecc4F1FD5aA09D2E13Ec9ebFdF102063d66F458',
@@ -298,9 +294,6 @@ export const actionAddresses = {
     CurveUsdSelfLiquidateWithColl:
              '0x7cE305FC2A18c6820a533AD418dC0A549aFeDcAF',
     CurveUsdGetDebt: '0x3Bb41d3f300dA758780fe7696bb4fB93cD7172fB',
-    CurveUsdCollRatioTrigger:
-             '0xFCc610809b735BB13E583c5E46595457083D2b0c',
-    CurveUsdCollRatioCheck: '0x8c65f37ca216de1625886431249be13ead051388',
     CurveUsdSelfLiquidateWithCollTransient:
              '0x9c41eA5D82AF27Fd436Cd4Cf525808313B35f0D1',
     CurveUsdLevCreateTransient:
@@ -363,12 +356,12 @@ export const actionAddresses = {
     KingClaim: '0xd4C4D1Ef0e79389173EBc247972F355c6f2FEC76',
 
     // Fluid
-    FluidVaultT1Open: '0x372404335C05C2493Ff156Ef60cC0B286f6f2971',
+    FluidVaultT1Open: '0x48a3cBc7cF4E8e5CB8A09b79b9c7FcE8256E0bb3',
     FluidVaultT1Adjust: '0x0Dfe1e40F3DA8687a68824022176bE547Ecc0906',
-    FluidVaultT1Borrow: '0x36AF0cE762a016e8b4a80c70Af406DFcBc1FCbD4',
+    FluidVaultT1Borrow: '0x09a374e900626a018A9287f27Fbe1562FD6Bd1f9',
     FluidVaultT1Payback: '0x8D56b267C6a3e5295EFAebC67Ac413483c885C05',
-    FluidVaultT1Withdraw: '0x5673b9ab4A035C5C7474C344664Be91DaFafa17E',
-    FluidVaultT1Supply: '0x0c6100209D8A0bb14CC7d18e45dA1bd1E7a3a187',
+    FluidVaultT1Withdraw: '0x453fEe0d4C6fb9c3f52549b1b2555E315D8aB720',
+    FluidVaultT1Supply: '0x7844869E49D4ce4c12cc708889bdA21daeb0DD48',
     FluidView: '0xDd71a9cd4902a0BA417e609b986FA6A96D465C57',
     FluidClaim: '0x0bC0aeF7702C204DEF308994C84D8fBce676dB47',
 
@@ -426,7 +419,7 @@ export const actionAddresses = {
     UnwrapEth: '0x1Fa75B00A05C2EbBd0EDF253a63c209966337A0d',
     SendToken: '0xA9ae6D43C259697384AdAC38bA3c7b76Bff56408',
     SendTokens: '0x19A76c9fe166006FBffEcE6528894AeF9263911c',
-    PullToken: '0x392579E020a688068422A925c85f28bFD12a7EBB',
+    PullToken: '0x98c753531420605c3120be777183E6B1096c1B80',
     SumInputs: '0xd19C646Be027a7a04ea4201f116d43659b8b5f65',
     SubInputs: '0x60d00020f12dd202eAfDba84e8F69E165a84c64D',
     ApproveToken: '0x842a81d2cfe26d401CD63Cc14e9DEf275c197C1a',
@@ -460,9 +453,7 @@ export const actionAddresses = {
     FLAaveV3CarryDebt: '0x4ab7a392aF23215A9049A64F3B2d44726aD2D6fe',
 
     // Automation and fees
-    AaveV3RatioTrigger: '0xB76e3f7694589D0f34ba43b17AD0D15350Ab5f85',
-    GasFeeTakerL2: '0xB3dB299622A9DB0E944ccda2Ef899d6fF365B082',
-    AaveV3RatioCheck: '0x7A36779a7b5F1128B28932604057d5b63361297c',
+    GasFeeTakerL2: '0x116bDD4ac57c83Bc5bB6ec7e8d00f787f3D2CA0d',
 
     // Uniswap V3
     UniCollectV3: '0xad1D55a73D6d8b2218a4aD599c88d9550fb54cd7',
@@ -495,7 +486,7 @@ export const actionAddresses = {
     UnwrapEth: '0x2B69d494536098700910D167902D1d397dcA2B61',
     SendToken: '0x57E4563D9fA4cbaA174ce7B918ccBb6A3F51665b',
     SendTokens: '0x0b0183ECEcb86CFE89BDd044B8c76382319A1E4f',
-    PullToken: '0xD8B3769f74bd9F196C3416a42a91E786948898e6',
+    PullToken: '0x62581168af33821163E682073d599a8B5e39Cc4c',
     SumInputs: '0xc530f49c11e5946735df8bad41bc6a64d32b56bc',
     SubInputs: '0x8ec14f9568e1d7cf73b68df899808abd7fe6fc8d',
     SendTokenAndUnwrap: '0x009C5B1c7C844Bd662Da3991295b1B3Bd71a430c',
@@ -527,20 +518,19 @@ export const actionAddresses = {
 
     // CompV3
     CompV3Allow: '0x0380E8e13CdE0499c720999930CaA07A5744887c',
-    CompV3Borrow: '0x1C0eCc794fDA7c29aBd19E0b2F7dA166C237d616',
+    CompV3Borrow: '0x0DCA883BD8Dc1536f2212f8D6f5B65d018027470',
     CompV3Claim: '0xDa135F74a24FE2B23ECc35De227f5d3b000c5AdA',
-    CompV3Payback: '0xeA8b80944a70e6C290eb00Ae0298d2953aD3aA0C',
-    CompV3Supply: '0x82bf73d2083e69344747fff0d51816059db0113c',
+    CompV3Payback: '0x3402cEDcc00dBf6DD0f8c26f5a73a40c4834aadd',
+    CompV3Supply: '0x639DDBbE64532a10AC9B36C8acfCb8E9009aFAF4',
     CompV3Transfer: '0x9EB98fA05E89a598288B0386e66052Ba0d0B9911',
-    CompV3Withdraw: '0xb6c2dC95201630cAF7568cBdF434d787CD84dB79',
+    CompV3Withdraw: '0x4D6aff7782F4F96266724ebD57708eb63D7f9243',
 
     // Flashloan
     FLAction: '0xC3841d482C85910082295C51D425b674Ff2FFC7A',
     FLAaveV3CarryDebt: '0xEc6Db90d9EFa7cD75d5b716896A497e9d9103D5b',
 
     // Automation and fees
-    GasFeeTakerL2: '0x2F64f73B222B4978CAfd0295c0fa106cE5f34996',
-    AaveV3RatioCheck: '0x4a5c2cbCFB921b596Dec049389899CC8Eb4678ED',
+    GasFeeTakerL2: '0x560ECFEd1EfABf9EE19C47Dc93AAd973e03A7C42',
 
     // Uniswap V3
     UniCollectV3: '0xd521cbEfE58440d1C31FD0baF41fdfE18D028704',
@@ -553,7 +543,7 @@ export const actionAddresses = {
     LlamaLendCreate: '0xaf14226ad0d782c71d3acf94ad02d6a39c89ec79',
     LlamaLendSupply: '0x8f0814709d6d8b7c4b3021f7cb80e08476bc6959',
     LlamaLendBorrow: '0x4948135f8b3a8f3b51fbd1050f5d0f755accb8e7',
-    LlamaLendWithdraw: '0xd7a80e7a2296d75cd1eebc2f0de0cebd14fbe117',
+    LlamaLendWithdraw: '0x47199A5180d4B16683432f2a1BcBc9FF67CaE421',
     LlamaLendPayback: '0xB2B93495dA2Fee8F92513fBBfA804564110B63ee',
     LlamaLendSelfLiquidate: '0xC330F048B15CA5aadF34A9033B3a24c65200230A',
     LlamaLendGetDebt: '0x81c01f08b8fc4487501c88404ed17ebc17764f9c',
@@ -564,12 +554,12 @@ export const actionAddresses = {
              '0xebf090e5e83f4cd63d84db013ac8271761a953cf',
 
     // Fluid
-    FluidVaultT1Open: '0x1947Ce90ACCf0E243CcF85140fCceC2EfAeeA193',
+    FluidVaultT1Open: '0x5ecEB092Fd6AfdD314FfbE276302697c1f51a463',
     FluidVaultT1Adjust: '0x212bB7577B6b302450860E128Eb73Eb2F83514c7',
-    FluidVaultT1Borrow: '0x499da89aD564F5D6C828259ce55F53Fa288e7Be7',
+    FluidVaultT1Borrow: '0x4AD7121ed7233861118312529522bD4E00c55feE',
     FluidVaultT1Payback: '0x19FF948437B7f1221173effC029739568F5f844a',
-    FluidVaultT1Withdraw: '0xc13d93227d97197e5F1751d0a3e80c1080A5fa2B',
-    FluidVaultT1Supply: '0xBCF0Dc5bb2C4434AD07369207904F5900d391b0B',
+    FluidVaultT1Withdraw: '0x130A5A60bc91649b1a31847BC3310C8bd259c48F',
+    FluidVaultT1Supply: '0xA7388AA09A8E886D95735a270BFaE68f3A6E7388',
     FluidView: '0xc63b7847202324E3F3746A2f1E275598e33D5404',
 
     // Fluid DEX actions
@@ -607,7 +597,7 @@ export const actionAddresses = {
     DFSSellNoFee: '0x0000000000000000000000000000000000000000',
     WrapEth: '0x491cc4AFbE0081C3464DeF1114ba27BE114b2401',
     UnwrapEth: '0xcF91546046F16B3c38b890CC508E280BEffa66b9',
-    SendToken: '0x1420f4977E7B71AFddccBFc6F6e1505CefdF99F0',
+    SendToken: '0x2261F1eB2fBA22787dF48eE600616c8511667c69',
     SendTokens: '0xEDdD613910D9b055d8F59DE374d4E963a9f98533',
     PullToken: '0x5B0B7E38C2a8e46CfAe13c360BC5927570BeEe94',
     ApproveToken: '0x24cb522be664b2a1ab9d37df7a3bded887566e18',
@@ -647,12 +637,12 @@ export const actionAddresses = {
 
     // CompV3
     CompV3Allow: '0x3Fe56B85BBcD759459408Bd8434c37bac93e26bF',
-    CompV3Borrow: '0x74346bf868Dc9201922A7F7DD26917F7BF5F0f3b',
+    CompV3Borrow: '0xE6e2Aa26A7a9fC2BA3c30ACB715905d5749B5c2b',
     CompV3Claim: '0xD51F6C1c9bE837E5fd93e31214AeCaFde753E90e',
-    CompV3Payback: '0x73c627b48cb7c2b319E496fc55535Db6eD2c3445',
-    CompV3Supply: '0x94b63bf925C2Ab17F7df6914E110E969cC36A93e',
+    CompV3Payback: '0x0C9F3aeD4Dcf8dCd7dC4A1D1e42717cFbbE032A7',
+    CompV3Supply: '0x53E9c01B8A74DBB06e83499682aa092186610cBc',
     CompV3Transfer: '0xdCAF9C6Bccc062Bc1b8704AA37005897FeA257a0',
-    CompV3Withdraw: '0x8543133c3827D29b67D2b012101f463c870C1790',
+    CompV3Withdraw: '0x966A54e22124E5058B3F77A28Dd858E819fB3B17',
 
     // Morpho Blue
     MorphoBlueSupply: '0xB4e67A3aF1707567D410f1E18B0CF7DCc38e03BA',
@@ -672,12 +662,12 @@ export const actionAddresses = {
     MorphoBlueClaim: '0xE279E9100d6d524602f98E8736BA5F8f065Dd3e0',
 
     // Fluid
-    FluidVaultT1Open: '0xCd4d5896AEAf97e738d3E7215ac01c2CF97474bc',
+    FluidVaultT1Open: '0x64F99ec769Ba6C9715FE3fb692B13613878e8490',
     FluidVaultT1Adjust: '0x2f7839a733B93641aa6a6AF0b593202335c351D3',
-    FluidVaultT1Borrow: '0x8dCBF436cC0971FE29886E58CE0CAeb36d43E91E',
+    FluidVaultT1Borrow: '0xB5320bCea03A555D301503eDFD52E805b0f80323',
     FluidVaultT1Payback: '0xD4cEe5755e4f713B69f5Fc73068505ec6B9ee2a2',
-    FluidVaultT1Withdraw: '0x26bE6a2EdE97aE826ed9DA8Fb79428037fe55cEB',
-    FluidVaultT1Supply: '0x028ACA45244d4897ff80ef65ed0b735Bb0D4B0A5',
+    FluidVaultT1Withdraw: '0xfd5e2fde647E3A66c28A9b7b76bf4771C477e68a',
+    FluidVaultT1Supply: '0x87c688cfA5F48c66462e07850FdD0Be7C9Db4F2c',
     FluidView: '0x533C19808a1612c411fe8C1B5CBbee44bE1921B9',
 
     // Fluid DEX actions

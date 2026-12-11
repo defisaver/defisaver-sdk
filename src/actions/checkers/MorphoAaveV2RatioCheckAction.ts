@@ -14,7 +14,7 @@ export class MorphoAaveV2RatioCheckAction extends Action {
    * @param user Address of the user we are checking the ratio for (default to proxy)
    */
   constructor(ratioState:uint8, targetRatio:uint256, user:EthAddress) {
-    super('MorphoAaveV2RatioCheck', getAddr('MorphoAaveV2RatioCheck'), ['uint8', 'uint256', 'address'], [ratioState, targetRatio, user]);
+    super('MorphoAaveV2RatioCheck', getAddr('Empty'), ['uint8', 'uint256', 'address'], [ratioState, targetRatio, user]);
 
     this.mappableArgs = [
       this.args[0],
