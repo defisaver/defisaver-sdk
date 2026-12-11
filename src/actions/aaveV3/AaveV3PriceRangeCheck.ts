@@ -15,18 +15,20 @@ export class AaveV3PriceRangeCheck extends Action {
    * @param quoteToken Token in which the price is expressed
    * @param minPrice Min allowed price of base token in quote token, scaled by 1e18
    * @param maxPrice Max allowed price of base token in quote token, scaled by 1e18
+   * @param market Address provider for specific market
    */
   constructor(
     baseToken: EthAddress,
     quoteToken: EthAddress,
     minPrice: uint256,
     maxPrice: uint256,
+    market: EthAddress,
   ) {
     super(
       'AaveV3PriceRangeCheck',
       getAddr('Empty'),
-      ['address', 'address', 'uint256', 'uint256'],
-      [baseToken, quoteToken, minPrice, maxPrice],
+      ['address', 'address', 'uint256', 'uint256', 'address'],
+      [baseToken, quoteToken, minPrice, maxPrice, market],
     );
 
     this.mappableArgs = [
@@ -34,6 +36,7 @@ export class AaveV3PriceRangeCheck extends Action {
       this.args[1],
       this.args[2],
       this.args[3],
+      this.args[4],
     ];
   }
 }
