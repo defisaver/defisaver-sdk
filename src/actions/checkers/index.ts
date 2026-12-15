@@ -18,4 +18,4 @@ export * from './FluidRatioCheckAction';
 export * from './SparkTargetRatioCheck';
 export * from './AaveV4RatioCheckAction';
 export * from './AaveV3TsiOptimizedRatioCheckAction';
-export * from './AmountBasedCheckAction';
+export * from './StrategyExecutionAmountCheckAction';

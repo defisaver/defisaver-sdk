@@ -3,14 +3,14 @@ import { getAddr } from '../../addresses';
 import { EthAddress, uint256 } from '../../types';
 
 /**
- * AmountBasedCheckAction - Tracks the total amount executed across partial executions of a sub
- * in StrategyAmountStorage and reverts if it exceeds the target amount.
+ * StrategyExecutionAmountCheckAction - Tracks the total amount executed across partial executions of a sub
+ * in StrategyExecutionAmountStorage and reverts if it exceeds the target amount.
  *
  * @dev Returns the total executed amount, including the current execution.
  *
  * @category Checkers
  */
-export class AmountBasedCheckAction extends Action {
+export class StrategyExecutionAmountCheckAction extends Action {
   /**
    * @param token Token the amounts are expressed in. Always the source token of the strategy's sell action
    * @param currentAmount Amount used in the current execution
@@ -24,7 +24,7 @@ export class AmountBasedCheckAction extends Action {
     subId: uint256,
   ) {
     super(
-      'AmountBasedCheck',
+      'StrategyExecutionAmountCheck',
       getAddr('Empty'),
       ['address', 'uint256', 'uint256', 'uint256'],
       [token, currentAmount, targetAmount, subId],
