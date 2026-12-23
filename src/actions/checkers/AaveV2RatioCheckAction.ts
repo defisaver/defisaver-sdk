@@ -13,7 +13,7 @@ export class AaveV2RatioCheckAction extends Action {
    * @param targetRatio The ratio user want to be at
    */
   constructor(ratioState:uint8, targetRatio:uint256) {
-    super('AaveV2RatioCheck', getAddr('AaveV2RatioCheck'), ['uint8', 'uint256'], [ratioState, targetRatio]);
+    super('AaveV2RatioCheck', getAddr('Empty'), ['uint8', 'uint256'], [ratioState, targetRatio]);
 
     this.mappableArgs = [
       this.args[0],

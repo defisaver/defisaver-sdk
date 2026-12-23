@@ -13,7 +13,7 @@ export class LiquityRatioCheckAction extends Action {
    * @param targetRatio The ratio user want to be at
    */
   constructor(ratioState:uint8, targetRatio:uint256) {
-    super('LiquityRatioCheck', getAddr('LiquityRatioCheck'), ['uint8', 'uint256'], [ratioState, targetRatio]);
+    super('LiquityRatioCheck', getAddr('Empty'), ['uint8', 'uint256'], [ratioState, targetRatio]);
 
     this.mappableArgs = [
       this.args[0],
