@@ -19,3 +19,4 @@ export * from './SparkTargetRatioCheck';
 export * from './AaveV4RatioCheckAction';
 export * from './AaveV3TsiOptimizedRatioCheckAction';
 export * from './StrategyExecutionAmountCheckAction';
+export * from './AaveV3PriceRangeCheckAction';

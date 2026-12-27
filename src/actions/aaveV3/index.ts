@@ -10,4 +10,3 @@ export * from './AaveV3SwapBorrowRateModeAction';
 export * from './AaveV3DelegateCredit';
 export * from './AaveV3DelegateWithSigAction';
 export * from './AaveV3StoreRatioAction';
-export * from './AaveV3PriceRangeCheck';
