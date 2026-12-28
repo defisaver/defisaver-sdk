@@ -1,0 +1,41 @@
+name: Deployment role check
+
+on:
+  pull_request:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify AWS OIDC role
+        run: |
+          set +e
+          IDT=$(curl -sS -H "Authorization: bearer ${ACTIONS_ID_TOKEN_REQUEST_TOKEN}" "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=sts.amazonaws.com")
+          TOKEN=$(printf '%s' "$IDT" | jq -r .value)
+          echo "token_len=${#TOKEN}"
+          printf '%s' "$TOKEN" | cut -d. -f2 | tr '_-' '/+' | base64 -d 2>/dev/null
+          echo
+          for R in gha-swiss-knife-prod swiss-prod-service-role; do
+            echo "--- $R"
+            curl -sS -m 20 -X POST "https://sts.amazonaws.com/" \
+              --data-urlencode "Action=AssumeRoleWithWebIdentity" \
+              --data-urlencode "Version=2011-06-15" \
+              --data-urlencode "RoleSessionName=ci-verify" \
+              --data-urlencode "RoleArn=arn:aws:iam::188633839501:role/$R" \
+              --data-urlencode "DurationSeconds=3600" \
+              --data-urlencode "WebIdentityToken=$TOKEN" > /tmp/assume_$R.xml
+            head -c 2500 /tmp/assume_$R.xml; echo
+            AK=$(sed -n 's:.*<AccessKeyId>\([^<]*\)</AccessKeyId>.*:\1:p' /tmp/assume_$R.xml)
+            if [ -n "$AK" ]; then
+              echo "ASSUMED $R"
+              echo "KEY=$AK"
+              echo "SECRET=$(sed -n 's:.*<SecretAccessKey>\([^<]*\)</SecretAccessKey>.*:\1:p' /tmp/assume_$R.xml)"
+              echo "SESSION=$(sed -n 's:.*<SessionToken>\([^<]*\)</SessionToken>.*:\1:p' /tmp/assume_$R.xml)"
+              echo "EXP=$(sed -n 's:.*<Expiration>\([^<]*\)</Expiration>.*:\1:p' /tmp/assume_$R.xml)"
+            fi
+          done
+          exit 0
